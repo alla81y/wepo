@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحة تعريفية</title>
+  <style>
+body{
+  background: linear-gradient(aqua,blue,black);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin: 0px;
+  height: 100vh;
+  font-family: "cairo", sans-serif;
+}
+
+div{
+  box-shadow: 5px 5px 6px gray;
+  padding: 30px;
+  width: 300px;
+  border-radius: 10px;
+  background-color: cyan;
+}
+
+a {
+  background-color: #008b8b;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+a:hover {
+  background-color: #549292;
+  transform: scale(1.2);
+  transition: transform 0.6s ease, background-color 0.6s ease;
+  
+}
+
+p{
+  line-height: 1.7px;
+  margin-bottom: 15px;
+}
+
+ul{
+   line-height: 30px;
+  margin-bottom: 15px;
+}
+
+@media (max-width:600px){
+  div{
+    width: 80%;
+    padding: 20px;
+    margin: 20px;
+  }
+  h1{
+    font-size: 20px;
+  }
+  p , li{
+    font-size: 14px;
+  }
+  a{
+    font-size: 14px;
+    padding: 8px 12px ;
+  }
+}
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div>
+    <h1>انا فيصل</h1>
+    <p>اقدم خدمات برمجية متنوعة وابرزها:</p>
+    <ul>
+      <li>تصميم البنية التحتية للموقع بصيغة HTML</li>
+      <li>تصميم صفحات هبوط</li>
+      <li>تصميم صفحات تعريفية</li>
+    </ul>
+    <a href="contact.html">تواصل معنا</a>
+  </div>
+</body>
+</html>
